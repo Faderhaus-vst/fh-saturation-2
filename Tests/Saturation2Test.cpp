@@ -495,7 +495,7 @@ int main()
             worstThd = juce::jmax (worstThd, t);
             line << juce::String (juce::roundToInt (hz)) << " Hz " << pbtest::fmt (g, 2) << " dB/" << pbtest::fmt (t, 1) << " dB; ";
         }
-        // Vergleich Saturn 2 (Standard, -18 dBFS): Pegel bis +2,1 dB, Klirr -33 dB (63 Hz) .. -52 dB (1 kHz)
+        // Vergleich mit Referenz (Standard, -18 dBFS): Pegel bis +2,1 dB, Klirr -33 dB (63 Hz) .. -52 dB (1 kHz)
         float thd1k = 0.0f;
         {
             auto d = makeDsp();
